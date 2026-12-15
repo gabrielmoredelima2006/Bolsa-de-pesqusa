@@ -1,0 +1,5 @@
+Layer 1: 356
+Layer 2: 117
+Dropout: True
+Activation: relu
+Learning Rate: 0.009731009896553235

@@ -1,0 +1,8 @@
+Média de manipulação de dados: 0.0495s
+
+Média de sintonização AD: 0.0002s
+
+Média de treinamento: 14.1604s
+
+Média de cálculos: 0.2174s
+

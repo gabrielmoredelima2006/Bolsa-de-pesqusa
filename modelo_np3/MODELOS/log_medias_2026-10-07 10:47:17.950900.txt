@@ -1,0 +1,8 @@
+Média de manipulação de dados: 0.0216s
+
+Média de Random Search: 98.4330s
+
+Média de treinamento com KT: 27.4272s
+
+Média de cálculos com KT: 0.2369s
+

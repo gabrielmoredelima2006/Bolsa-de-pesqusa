@@ -1,0 +1,8 @@
+------ Consolida dados ModeloOriginal Execução iniciada em: 2026-10-05 20:31:10.927883
+
+------Consolida dados ModeloOriginal Execução terminada em: 2026-10-05 20:31:11.242824
+
+------ Consolida dados ModeloOriginal Execução iniciada em: 2026-10-07 09:15:04.338216
+
+------Consolida dados ModeloOriginal Execução terminada em: 2026-10-07 09:15:04.765998
+

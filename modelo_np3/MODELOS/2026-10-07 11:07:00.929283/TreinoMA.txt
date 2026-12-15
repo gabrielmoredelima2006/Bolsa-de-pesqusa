@@ -1,0 +1,5 @@
+------Treinamento iniciado em: 2026-10-07 11:07:00.981140
+
+------ Treinamento encerrado em: 2026-10-07 11:07:15.141597
+
+Tempo: 14.160379409790039

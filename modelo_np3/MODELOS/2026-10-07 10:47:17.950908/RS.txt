@@ -1,0 +1,9 @@
+------Random Search iniciada em: 2026-10-07 10:43:02.799616
+
+------Random Search iniciada em: 2026-10-07 10:46:50.809971
+
+------Random Search iniciada em: 2026-10-07 10:47:17.973507
+
+------ Random Search encerrada em: 2026-10-07 10:48:56.406992
+
+Tempo: 98.43299460411072

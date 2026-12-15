@@ -1,0 +1,5 @@
+Layer 1: 390
+Layer 2: 297
+Dropout: False
+Activation: tanh
+Learning Rate: 0.0028821802172376942

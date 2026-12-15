@@ -1,0 +1,5 @@
+------Manipulação dos dados iniciada em: 2026-10-07 11:07:00.929283
+
+------ Manipulação encerrada em: 2026-10-07 11:07:00.980185
+
+Tempo: 0.04954075813293457
